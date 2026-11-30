@@ -20,7 +20,7 @@
     --bs-orange: #fd7e14;
     --bs-yellow: #e4c662;
     --bs-green: #67c29c;
-    --bs-teal: #b74079;
+    --bs-teal: #0000ff;
     --bs-cyan: #1cabc4;
     --bs-white: #fff;
     --bs-gray: #6c757d;
@@ -34,7 +34,7 @@
     --bs-gray-700: #495057;
     --bs-gray-800: #343a40;
     --bs-gray-900: #212529;
-    --bs-primary: #b74079;
+    --bs-primary: #0000ff;
     --bs-secondary: #7464a1;
     --bs-success: #67c29c;
     --bs-info: #1cabc4;
@@ -61,7 +61,7 @@
     --bs-font-sans-serif: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
     --bs-font-monospace: SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
     --bs-gradient: linear-gradient(180deg, rgba(255, 255, 255, 0.15), rgba(255, 255, 255, 0));
-    --bs-body-font-family: Nunito, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol, Noto Color Emoji;
+    --bs-body-font-family: "Space Grotesk", -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol, Noto Color Emoji;
     --bs-body-font-size: 1rem;
     --bs-body-font-weight: 400;
     --bs-body-line-height: 1.5;
@@ -153,7 +153,7 @@ h2,
 h3,
 .h3 {
     font-size: calc(1.3rem + 0.6vw);
-    font-family: "Oswald", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    font-family: "Syne", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
 }
 
 @media (min-width: 1200px) {
@@ -161,7 +161,7 @@ h3,
     h3,
     .h3 {
         font-size: 1.75rem;
-        font-family: "Oswald", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+        font-family: "Syne", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
     }
 }
 
@@ -174,7 +174,7 @@ h4,
 
     h4,
     .h4 {
-        font-family: "Oswald", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+        font-family: "Syne", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
         font-size: 1.2rem;
     }
 }
@@ -274,12 +274,12 @@ sup {
 }
 
 a {
-    color: #b74079;
+    color: #0000ff;
     text-decoration: underline;
 }
 
 a:hover {
-    color: #50817e;
+    color: #0000b3;
 }
 
 a:not([href]):not([class]),
@@ -2659,8 +2659,8 @@ textarea.form-control-lg {
 }
 
 .form-check-input:checked {
-    background-color: #b74079;
-    border-color: #b74079;
+    background-color: #0000ff;
+    border-color: #0000ff;
 }
 
 .form-check-input:checked[type=checkbox] {
@@ -2672,8 +2672,8 @@ textarea.form-control-lg {
 }
 
 .form-check-input[type=checkbox]:indeterminate {
-    background-color: #b74079;
-    border-color: #b74079;
+    background-color: #0000ff;
+    border-color: #0000ff;
     background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3e%3cpath fill='none' stroke='%23fff' stroke-linecap='round' stroke-linejoin='round' stroke-width='3' d='M6 10h8'/%3e%3c/svg%3e");
 }
 
@@ -2764,7 +2764,7 @@ textarea.form-control-lg {
     width: 1rem;
     height: 1rem;
     margin-top: -0.25rem;
-    background-color: #b74079;
+    background-color: #0000ff;
     border: 0;
     border-radius: 1rem;
     -webkit-transition: background-color 0.15s ease-in-out, border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
@@ -2797,7 +2797,7 @@ textarea.form-control-lg {
 .form-range::-moz-range-thumb {
     width: 1rem;
     height: 1rem;
-    background-color: #b74079;
+    background-color: #0000ff;
     border: 0;
     border-radius: 1rem;
     -moz-transition: background-color 0.15s ease-in-out, border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
@@ -3283,8 +3283,8 @@ fieldset:disabled .btn {
 
 .btn-primary {
     color: #fff;
-    background-color: #b74079;
-    border-color: #b74079;
+    background-color: #0000ff;
+    border-color: #0000ff;
 }
 
 .btn-primary:hover {
@@ -3322,8 +3322,8 @@ fieldset:disabled .btn {
 .btn-primary:disabled,
 .btn-primary.disabled {
     color: #fff;
-    background-color: #b74079;
-    border-color: #b74079;
+    background-color: #0000ff;
+    border-color: #0000ff;
 }
 
 .btn-secondary {
@@ -3732,14 +3732,14 @@ fieldset:disabled .btn {
 }
 
 .btn-outline-primary {
-    color: #b74079;
-    border-color: #b74079;
+    color: #0000ff;
+    border-color: #0000ff;
 }
 
 .btn-outline-primary:hover {
     color: #fff;
-    background-color: #b74079;
-    border-color: #b74079;
+    background-color: #0000ff;
+    border-color: #0000ff;
 }
 
 .btn-check:focus + .btn-outline-primary,
@@ -3753,8 +3753,8 @@ fieldset:disabled .btn {
 .btn-outline-primary.active,
 .btn-outline-primary.dropdown-toggle.show {
     color: #fff;
-    background-color: #b74079;
-    border-color: #b74079;
+    background-color: #0000ff;
+    border-color: #0000ff;
 }
 
 .btn-check:checked + .btn-outline-primary:focus,
@@ -3767,7 +3767,7 @@ fieldset:disabled .btn {
 
 .btn-outline-primary:disabled,
 .btn-outline-primary.disabled {
-    color: #b74079;
+    color: #0000ff;
     background-color: transparent;
 }
 
@@ -4133,7 +4133,7 @@ fieldset:disabled .btn {
 
 .btn-link {
     font-weight: 400;
-    color: #b74079;
+    color: #0000ff;
     text-decoration: underline;
 }
 
@@ -4486,7 +4486,7 @@ fieldset:disabled .btn {
 .dropdown-item:active {
     color: #fff;
     text-decoration: none;
-    background-color: #b74079;
+    background-color: #0000ff;
 }
 
 .dropdown-item.disabled,
@@ -4534,7 +4534,7 @@ fieldset:disabled .btn {
 .dropdown-menu-dark .dropdown-item.active,
 .dropdown-menu-dark .dropdown-item:active {
     color: #fff;
-    background-color: #b74079;
+    background-color: #0000ff;
 }
 
 .dropdown-menu-dark .dropdown-item.disabled,
@@ -4676,7 +4676,7 @@ fieldset:disabled .btn {
 .nav-link {
     display: block;
     padding: 0.5rem 1rem;
-    color: #b74079;
+    color: #0000ff;
     text-decoration: none;
     transition: color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s ease-in-out;
 }
@@ -4744,7 +4744,7 @@ fieldset:disabled .btn {
 .nav-pills .nav-link.active,
 .nav-pills .show > .nav-link {
     color: #fff;
-    background-color: #b74079;
+    background-color: #0000ff;
 }
 
 .nav-fill > .nav-link,
@@ -4781,7 +4781,7 @@ fieldset:disabled .btn {
     justify-content: space-between;
     padding-top: 0.5rem;
     padding-bottom: 0.5rem;
-    font-family: "Oswald", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    font-family: "Syne", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
 }
 
 .navbar > .container,
@@ -5681,7 +5681,7 @@ fieldset:disabled .btn {
 .page-link {
     position: relative;
     display: block;
-    color: #b74079;
+    color: #0000ff;
     text-decoration: none;
     background-color: #fff;
     border: 1px solid #dee2e6;
@@ -5716,8 +5716,8 @@ fieldset:disabled .btn {
 .page-item.active .page-link {
     z-index: 3;
     color: #fff;
-    background-color: #b74079;
-    border-color: #b74079;
+    background-color: #0000ff;
+    border-color: #0000ff;
 }
 
 .page-item.disabled .page-link {
@@ -5950,7 +5950,7 @@ fieldset:disabled .btn {
     color: #fff;
     text-align: center;
     white-space: nowrap;
-    background-color: #b74079;
+    background-color: #0000ff;
     transition: width 0.6s ease;
 }
 
@@ -6044,8 +6044,8 @@ fieldset:disabled .btn {
 .list-group-item.active {
     z-index: 2;
     color: #fff;
-    background-color: #b74079;
-    border-color: #b74079;
+    background-color: #0000ff;
+    border-color: #0000ff;
 }
 
 .list-group-item + .list-group-item {
@@ -6839,7 +6839,7 @@ fieldset:disabled .btn {
     z-index: 1080;
     display: block;
     margin: 0;
-    font-family: "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    font-family: "Space Grotesk", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
     font-style: normal;
     font-weight: 400;
     line-height: 1.5;
@@ -6966,7 +6966,7 @@ fieldset:disabled .btn {
     z-index: 1070;
     display: block;
     max-width: 276px;
-    font-family: "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    font-family: "Space Grotesk", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
     font-style: normal;
     font-weight: 400;
     line-height: 1.5;
@@ -7594,7 +7594,7 @@ fieldset:disabled .btn {
 }
 
 .link-primary {
-    color: #b74079;
+    color: #0000ff;
 }
 
 .link-primary:hover,
@@ -8088,7 +8088,7 @@ fieldset:disabled .btn {
 }
 
 .border-primary {
-    border-color: #b74079 !important;
+    border-color: #0000ff !important;
 }
 
 .border-secondary {
@@ -8922,7 +8922,7 @@ fieldset:disabled .btn {
 /* rtl:end:remove */
 .text-primary {
     --bs-text-opacity: 1;
-    color: #b74079 !important;
+    color: #0000ff !important;
 }
 
 .text-secondary {
@@ -12513,10 +12513,14 @@ body {
 }
 
 #mainNav .navbar-toggler {
-    font-size: 80%;
-    padding: 0.75rem;
-    color: #b74079;
-    border: 2px solid #b74079;
+    font-size: 1.5rem;
+    padding: 0.25rem 0.5rem;
+    color: #0000ff;
+    border: none;
+}
+
+#mainNav .navbar-toggler:focus {
+    box-shadow: none;
 }
 
 #mainNav .navbar-toggler:focus {
@@ -12524,7 +12528,7 @@ body {
 }
 
 #mainNav .navbar-brand {
-    color: #000;
+    color: #0000ff;
     font-weight: 700;
     padding: 0.9rem 0;
 }
@@ -12552,7 +12556,8 @@ body {
 
     #mainNav .navbar-brand {
         padding: 0.5rem 0;
-        color: #b74079;
+        color: #fff;
+        transition: color 0.3s ease-in-out;
     }
 
     #mainNav .nav-link {
@@ -12574,7 +12579,7 @@ body {
     }
 
     #mainNav.navbar-shrink .navbar-brand {
-        color: #b74079;
+        color: #0000ff;
     }
 
     #mainNav.navbar-shrink .nav-link {
@@ -12584,7 +12589,7 @@ body {
     }
 
     #mainNav.navbar-shrink .nav-link:hover {
-        color: #b74079;
+        color: #0000ff;
     }
 
     #mainNav.navbar-shrink .nav-link:active {
@@ -12592,9 +12597,9 @@ body {
     }
 
     #mainNav.navbar-shrink .nav-link.active {
-        color: #b74079;
+        color: #0000ff;
         outline: none;
-        border-bottom: 0.25rem solid #b74079;
+        border-bottom: 0.25rem solid #0000ff;
     }
 }
 
@@ -12602,7 +12607,7 @@ body {
     box-shadow: 0 0.1875rem 0.1875rem 0 rgba(0, 0, 0, 0.1) !important;
     box-shadow: 0 0.1875rem 0.1875rem 0 rgba(0, 0, 0, 0.1) !important;
     padding: 1.25rem 2rem;
-    font-family: "Oswald", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    font-family: "Syne", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
     font-size: 80%;
     text-transform: uppercase;
     border: 0;
@@ -12623,8 +12628,8 @@ body {
 
 .masthead h1,
 .masthead .h1 {
-    font-family: "Oswald", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
-    font-size: 2.5rem;
+    font-family: "Syne", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-size: 2rem;
     line-height: 2.5rem;
     color: white;
 }
@@ -12640,8 +12645,8 @@ body {
 
     .masthead h1,
     .masthead .h1 {
-        font-size: 4rem;
-        line-height: 4rem;
+        font-size: 2.85rem;
+        line-height: 3.35rem;
     }
 }
 
@@ -12653,8 +12658,8 @@ body {
 
     .masthead h1,
     .masthead .h1 {
-        font-size: 5rem;
-        line-height: 6.5rem;
+        font-size: 3.75rem;
+        line-height: 4.4rem;
     }
 
     .masthead h2,
@@ -12709,7 +12714,7 @@ body {
     }
 
     .projects-section .project-text hr {
-        border-color: #b74079;
+        border-color: #0000ff;
         border-width: 0.25rem;
         width: 30%;
     }
@@ -12728,7 +12733,7 @@ body {
     box-shadow: 0 0.1875rem 0.1875rem 0 rgba(0, 0, 0, 0.1) !important;
     padding: 1.25rem 2rem;
     height: auto;
-    font-family: "Oswald", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    font-family: "Syne", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
     font-size: 80%;
     text-transform: uppercase;
     border: 0;
@@ -12740,18 +12745,18 @@ body {
 
 .contact-section .card {
     border: 0;
-    border-bottom: 0.25rem solid #b74079;
+    border-bottom: 0.25rem solid #0000ff;
 }
 
 .contact-section .card h4,
 .contact-section .card .h4 {
     font-size: 0.8rem;
-    font-family: "Oswald", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    font-family: "Syne", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
     text-transform: uppercase;
 }
 
 .contact-section .card hr {
-    border-color: #b74079;
+    border-color: #0000ff;
     border-width: 0.25rem;
     width: 3rem;
 }
@@ -12787,7 +12792,7 @@ body {
 }
 
 .text-red {
-    color: #b74079 !important;
+    color: #0000ff !important;
 }
 
 .justify {
@@ -12796,7 +12801,7 @@ body {
 }
 
 .solid {
-    border-top: 3px solid #b74079;
+    border-top: 3px solid #0000ff;
     opacity: 1;
     max-width: 20%;
     margin: auto;
@@ -12817,7 +12822,7 @@ body {
     background-size: cover;
 }
 
-#parallax1 {
+.parallax-1 {
     background-color: black;
     background: linear-gradient(to bottom, rgba(0, 0, 0, 0.5) 0%, rgba(0, 0, 0, 0.7) 75%, #000 100%), url("../assets/img/2.jpg");
     background-position: center;
@@ -12830,7 +12835,7 @@ body {
 }
 
 
-#parallax4 {
+.parallax-4 {
     background-color: black;
     background: linear-gradient(to bottom, rgba(0, 0, 0, 0.5) 0%, rgba(0, 0, 0, 0.7) 75%, #000 100%), url("../assets/img/3.jpg");
     background-position: center;
@@ -12857,7 +12862,7 @@ body {
 }
 
 .padding-bot .imgline {
-    border-right: 7px solid #b74079;
+    border-right: 7px solid #0000ff;
     padding-right: 0;
 }
 
@@ -12869,7 +12874,7 @@ body {
 }
 
 li .other-link {
-    color: #b74079 !important;
+    color: #0000ff;
 
 }
 
@@ -13564,8 +13569,787 @@ li .other-link {
     animation: noise-anim 3s infinite step-end;
 }
 
+/* Organisers grid */
+.organiser {
+    text-align: center;
+    margin-bottom: 2.5rem;
+}
+
+.organiser-photo {
+    width: 100%;
+    max-width: 180px;
+    margin: 0 auto 1rem;
+    border-bottom: 5px solid #0000ff;
+}
+
+.organiser img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    filter: grayscale(100%);
+}
+
+.organiser h3 {
+    font-family: "Syne", sans-serif;
+    font-size: 1.05rem;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    margin-bottom: 0.35rem;
+}
+
+.organiser h3 a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.organiser p {
+    font-size: 0.85rem;
+    line-height: 1.4;
+    font-weight: 300;
+    color: #4a4a4a;
+    margin: 0;
+}
+
 .indent {
     display: block;
     text-align: left;
     margin-left: 40px;
+}
+
+/* About section */
+.about-section .about-intro {
+    margin-bottom: 5rem;
+}
+
+.about-section .about-lead {
+    font-family: "Syne", sans-serif;
+    font-size: 1.75rem;
+    line-height: 1.3;
+    color: #000;
+    margin-bottom: 1.5rem;
+}
+
+.about-section .about-body {
+    font-size: 1rem;
+    line-height: 1.7;
+    font-weight: 300;
+    color: #333;
+    margin-bottom: 2rem;
+}
+
+.photo-slot {
+    margin: 0 0 1rem;
+}
+
+/* Blue-and-black duotone */
+.duo {
+    display: block;
+    background: #0000ff;
+}
+
+.duo img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    display: block;
+    filter: contrast(1.1);
+    mix-blend-mode: luminosity;
+}
+
+.photo-slot-main .duo {
+    border-bottom: 6px solid #0000ff;
+}
+
+.photo-strip {
+    margin-bottom: 4rem;
+}
+
+@media (min-width: 992px) {
+    .about-section .about-lead {
+        font-size: 2.25rem;
+    }
+
+}
+
+/* Masthead tagline */
+.masthead .masthead-tagline {
+    font-family: "Syne", sans-serif;
+    font-weight: 400;
+    font-size: 1.25rem;
+    line-height: 1.3;
+    color: #fff;
+    margin: 1rem auto 0;
+}
+
+@media (min-width: 992px) {
+    .masthead .masthead-tagline {
+        font-size: 1.85rem;
+    }
+}
+
+/* ACM CHI link: white over the header, blue once scrolled */
+@media (min-width: 992px) {
+    #mainNav.navbar-shrink .other-link {
+        color: #0000ff;
+    }
+}
+
+/* Code-style accent font */
+#mainNav .navbar-brand .brand-code,
+#mainNav .nav-link,
+.masthead h2,
+.masthead .h2,
+.organiser p,
+.mono,
+.mono-label {
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+#mainNav .navbar-brand .brand-code {
+    font-weight: 400;
+    margin-left: 0.35em;
+}
+
+#mainNav .nav-link {
+    font-size: 0.9rem;
+    letter-spacing: 0.04em;
+}
+
+/* Light mono on the home page */
+#mainNav:not(.navbar-shrink) .nav-link,
+#mainNav:not(.navbar-shrink) .brand-code,
+.masthead h2,
+.masthead .h2 {
+    font-weight: 300;
+}
+
+.mono-label {
+    display: inline-block;
+    font-size: 0.85rem;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #0000ff;
+    margin-bottom: 0.35rem;
+}
+
+.masthead h2,
+.masthead .h2 {
+    letter-spacing: 0.02em;
+}
+
+.organiser p {
+    font-size: 0.75rem;
+    letter-spacing: 0;
+}
+
+@media (max-width: 991.98px) {
+    #mainNav .other-link {
+        color: #0000ff;
+    }
+}
+
+/* About: opening question */
+.about-question {
+    font-family: "Syne", sans-serif;
+    font-weight: 700;
+    font-size: 1.6rem;
+    line-height: 1.3;
+    text-align: center;
+    color: #0000ff;
+    padding: 2.5rem 1rem;
+    margin: 0 0 4rem;
+    border-top: 1px solid #ddd;
+    border-bottom: 1px solid #ddd;
+}
+
+.solid.solid-white {
+    border-top-color: #fff;
+}
+
+/* Call: join without submitting */
+.join-callout {
+    background: #0000ff;
+    color: #fff;
+    padding: 2rem 2rem 2.25rem;
+    margin: 0 0 3rem;
+    text-align: left;
+}
+
+.join-callout .mono-label {
+    color: #fff;
+    opacity: 0.8;
+}
+
+.join-callout p {
+    font-family: "Syne", sans-serif;
+    font-size: 1.35rem;
+    line-height: 1.35;
+    margin: 0;
+}
+
+.join-callout a {
+    color: #fff;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.join-callout a:hover {
+    color: #fff;
+    opacity: 0.8;
+}
+
+@media (min-width: 992px) {
+    .about-question {
+        font-size: 2.25rem;
+    }
+}
+
+/* ---------- Live title ---------- */
+.masthead .live-title {
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-weight: 300;
+    letter-spacing: -0.01em;
+}
+
+.live-title .title-line {
+    display: block;
+    min-height: 1.2em;
+}
+
+.live-title .has-cursor::after {
+    content: "";
+    display: inline-block;
+    width: 0.55em;
+    height: 0.9em;
+    margin-left: 0.08em;
+    vertical-align: -0.08em;
+    background: #0000ff;
+    animation: cursor-blink 0.9s steps(1) infinite;
+}
+
+.live-title .is-glitching {
+    display: block;
+    color: #fff;
+    text-shadow: 4px 0 #0000ff, -4px 0 #ff2bd6, 0 0 12px rgba(0, 0, 255, 0.8);
+    transform: translateX(-3px) skewX(-8deg);
+}
+
+@keyframes cursor-blink {
+    50% {
+        opacity: 0;
+    }
+}
+
+/* ---------- Ticker ---------- */
+.ticker {
+    background: #0000ff;
+    color: #fff;
+    overflow: hidden;
+    white-space: nowrap;
+    padding: 0.85rem 0;
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 0.85rem;
+    font-weight: 400;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    position: relative;
+    z-index: 2;
+}
+
+.ticker-track {
+    display: inline-flex;
+    animation: ticker-scroll 45s linear infinite;
+}
+
+.ticker-reverse .ticker-track {
+    animation-direction: reverse;
+}
+
+.ticker .tick-star {
+    margin: 0 1.5rem;
+}
+
+@keyframes ticker-scroll {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+/* ---------- Act cues above section titles ---------- */
+.act-cue {
+    display: block;
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 0.8rem;
+    letter-spacing: 0.15em;
+    color: #0000ff;
+    margin-bottom: 0.5rem;
+}
+
+.signup-section .act-cue {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+/* ---------- Running order ---------- */
+.running-order {
+    max-width: 720px;
+    margin: 0 auto 3rem;
+    text-align: left;
+}
+
+.ro-header {
+    display: flex;
+    justify-content: space-between;
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 0.8rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    border-bottom: 3px solid #000;
+    padding-bottom: 0.5rem;
+}
+
+.running-order .ro-session {
+    font-family: "Syne", sans-serif;
+    font-weight: 800;
+    font-size: 1.25rem;
+    text-transform: uppercase;
+    color: #0000ff;
+    margin: 1.75rem 0 0.25rem;
+}
+
+.running-order ol {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.running-order li {
+    display: grid;
+    grid-template-columns: 6rem 1fr;
+    gap: 1rem;
+    padding: 0.9rem 0;
+    border-bottom: 1px solid #ccc;
+}
+
+.ro-time {
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 0.85rem;
+    color: #0000ff;
+    padding-top: 0.2rem;
+}
+
+.ro-title {
+    display: block;
+    font-family: "Syne", sans-serif;
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+.ro-desc {
+    display: block;
+    font-size: 0.9rem;
+    font-weight: 300;
+    color: #555;
+}
+
+.ro-interval {
+    background: #0000ff;
+    color: #fff;
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+    text-transform: uppercase;
+    letter-spacing: 0.4em;
+    text-align: center;
+    padding: 0.6rem;
+    margin: 2rem 0 0.5rem;
+}
+
+.ro-curtain {
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+    text-align: center;
+    color: #6b6b6b;
+    margin-top: 1.5rem;
+}
+
+/* ---------- Oversized outlined words ---------- */
+.has-giant {
+    position: relative;
+    overflow: hidden;
+}
+
+.has-giant > .container {
+    position: relative;
+    z-index: 1;
+}
+
+.giant-word {
+    display: none;
+}
+
+@media (min-width: 992px) {
+    .giant-word {
+        display: block;
+        position: absolute;
+        top: 6rem;
+        font-family: "Syne", sans-serif;
+        font-weight: 800;
+        font-size: 16rem;
+        line-height: 1;
+        letter-spacing: -0.02em;
+        color: transparent;
+        -webkit-text-stroke: 2px rgba(0, 0, 255, 0.35);
+        writing-mode: vertical-rl;
+        pointer-events: none;
+        user-select: none;
+        z-index: 0;
+    }
+
+    .giant-right {
+        right: -4.5rem;
+    }
+
+    .giant-left {
+        left: -3rem;
+        top: 50%;
+        font-size: 9rem;
+        transform: translateY(-50%) rotate(180deg);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .ticker-track {
+        animation: none;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .running-order li {
+        grid-template-columns: 4.25rem 1fr;
+        gap: 0.75rem;
+    }
+
+    .ro-header {
+        letter-spacing: 0.04em;
+    }
+}
+
+@media (min-width: 992px) {
+    #mainNav .nav-link {
+        white-space: nowrap;
+        padding-left: 0.7rem;
+        padding-right: 0.7rem;
+    }
+}
+
+/* ---------- Accessibility ---------- */
+.skip-link {
+    position: absolute;
+    top: -100px;
+    left: 1rem;
+    z-index: 2000;
+    background: #0000ff;
+    color: #fff;
+    padding: 0.75rem 1.25rem;
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+    text-decoration: none;
+}
+
+.skip-link:focus {
+    top: 1rem;
+    color: #fff;
+}
+
+a:focus-visible,
+button:focus-visible,
+.navbar-toggler:focus-visible {
+    outline: 3px solid #0000ff;
+    outline-offset: 3px;
+    box-shadow: none;
+}
+
+.masthead a:focus-visible,
+.signup-section a:focus-visible,
+.join-callout a:focus-visible,
+.footer a:focus-visible {
+    outline-color: #fff;
+}
+
+@media (min-width: 992px) {
+    #mainNav:not(.navbar-shrink) a:focus-visible {
+        outline-color: #fff;
+    }
+}
+
+/* Fixed backgrounds misbehave on phones and tablets */
+@media (max-width: 991.98px), (hover: none) {
+    .parallax-1,
+    .parallax-4,
+    #parallax3 {
+        background-attachment: scroll;
+        padding-bottom: 220px;
+    }
+}
+
+/* Long words and small screens */
+.masthead .live-title {
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 374.98px) {
+    .masthead h1,
+    .masthead .h1 {
+        font-size: 1.6rem;
+        line-height: 2.1rem;
+    }
+
+    .join-callout {
+        padding: 1.5rem;
+    }
+
+    .join-callout p {
+        font-size: 1.15rem;
+    }
+}
+
+/* ---------- Photo effects ---------- */
+/* Scanlines over every photo, like a camera feed on stage */
+.organiser-photo,
+.duo {
+    position: relative;
+    overflow: hidden;
+}
+
+.organiser-photo::after,
+.duo::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: repeating-linear-gradient(0deg, rgba(0, 0, 0, 0.22) 0 1px, transparent 1px 3px);
+}
+
+/* Organisers: hover or focus flips the photo to blue duotone with a glitch jolt */
+.organiser-photo {
+    background: #0000ff;
+}
+
+.organiser-photo img {
+    transition: filter 0.25s ease;
+}
+
+.organiser:hover .organiser-photo img,
+.organiser:focus-within .organiser-photo img {
+    filter: grayscale(100%) contrast(1.2);
+    mix-blend-mode: multiply;
+    animation: photo-glitch 0.45s steps(2) 1;
+}
+
+@keyframes photo-glitch {
+    0% {
+        transform: translate(0);
+        clip-path: inset(0 0 0 0);
+    }
+
+    20% {
+        transform: translate(-6px, 2px);
+        clip-path: inset(10% 0 55% 0);
+    }
+
+    40% {
+        transform: translate(5px, -2px);
+        clip-path: inset(60% 0 8% 0);
+    }
+
+    60% {
+        transform: translate(-3px, 0);
+        clip-path: inset(30% 0 35% 0);
+    }
+
+    80% {
+        transform: translate(2px, 1px);
+        clip-path: inset(0 0 0 0);
+    }
+
+    100% {
+        transform: translate(0);
+        clip-path: inset(0 0 0 0);
+    }
+}
+
+/* ---------- Reduced motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+    .live-title .has-cursor::after,
+    .glitch,
+    .organiser-photo img {
+        animation: none !important;
+    }
+
+    .organiser-photo img {
+        transition: none;
+    }
+}
+
+/* Keep the site name and menu button on one row on phones */
+@media (max-width: 575.98px) {
+    #mainNav .navbar-brand {
+        font-size: 0.95rem;
+        white-space: nowrap;
+    }
+}
+
+@media (max-width: 374.98px) {
+    #mainNav .navbar-brand {
+        font-size: 0.75rem;
+    }
+
+    #mainNav .navbar-brand .brand-code {
+        margin-left: 0.2em;
+    }
+}
+
+@media (max-width: 991.98px) {
+    #mainNav .navbar-brand {
+        margin-right: 0.5rem;
+    }
+
+    #mainNav .navbar-toggler {
+        padding: 0.25rem;
+    }
+}
+
+/* The glitch overlay is 100vw wide and nudged sideways, so clip it */
+.masthead {
+    overflow: hidden;
+}
+
+/* Small laptops: tighten the menu so it fits beside the site name */
+@media (min-width: 992px) and (max-width: 1199.98px) {
+    #mainNav .nav-link {
+        font-size: 0.78rem;
+        padding-left: 0.45rem;
+        padding-right: 0.45rem;
+    }
+
+    #mainNav .navbar-brand {
+        font-size: 1.05rem;
+    }
+}
+
+/* ---------- Static glitch ---------- */
+/* Two offset slices of the same text sit behind it, like a frozen video glitch */
+.glitch-static {
+    position: relative;
+    display: inline-block;
+    isolation: isolate;
+}
+
+.glitch-static::before,
+.glitch-static::after {
+    content: attr(data-text);
+    content: attr(data-text) / "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: -1;
+    pointer-events: none;
+}
+
+.glitch-static::before {
+    color: #ff2bd6;
+    clip-path: inset(8% 0 58% 0);
+    transform: translateX(-3px);
+}
+
+.glitch-static::after {
+    color: #00d4ff;
+    clip-path: inset(55% 0 12% 0);
+    transform: translateX(3px);
+}
+
+/* Outlined giant words: slices shifted along the line */
+.giant-word.glitch-static {
+    position: absolute;
+    display: none;
+}
+
+@media (min-width: 992px) {
+    .giant-word.glitch-static {
+        display: block;
+    }
+}
+
+.giant-word.glitch-static::before,
+.giant-word.glitch-static::after {
+    color: transparent;
+    width: auto;
+    height: 100%;
+}
+
+.giant-word.glitch-static::before {
+    -webkit-text-stroke: 2px rgba(255, 43, 214, 0.45);
+    clip-path: inset(0 55% 0 8%);
+    transform: translate(10px, 14px);
+}
+
+.giant-word.glitch-static::after {
+    -webkit-text-stroke: 2px rgba(0, 0, 255, 0.5);
+    clip-path: inset(0 10% 0 62%);
+    transform: translate(-8px, -20px);
+}
+
+/* Dividers with a displaced echo */
+.solid {
+    background-image: linear-gradient(#ff2bd6, #ff2bd6);
+    background-size: 45% 3px;
+    background-position: 85% 5px;
+    background-repeat: no-repeat;
+}
+
+/* Blocks with a chromatic offset edge */
+.join-callout {
+    box-shadow: -6px 6px 0 #ff2bd6;
+}
+
+.ro-interval {
+    box-shadow: 5px -4px 0 #ff2bd6;
+}
+
+.photo-slot-main .duo {
+    box-shadow: 8px 8px 0 #ff2bd6;
+}
+
+/* ---------- Photo captions ---------- */
+.photo-slot figcaption {
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 0.75rem;
+    line-height: 1.55;
+    letter-spacing: 0;
+    color: #4a4a4a;
+    text-align: left;
+    margin-top: 0.85rem;
+    padding-left: 0.75rem;
+    border-left: 2px solid #0000ff;
+}
+
+.photo-slot .cap-title {
+    font-style: italic;
+    color: #0000ff;
+}
+
+.photo-slot-main figcaption {
+    margin-top: 1.25rem;
+}
+
+.photo-programme {
+    margin: 0 auto 3.5rem;
+    max-width: 720px;
+}
+
+.photo-banner .duo {
+    box-shadow: -8px 8px 0 #ff2bd6;
 }
