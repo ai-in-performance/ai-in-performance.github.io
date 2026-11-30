@@ -14353,3 +14353,175 @@ button:focus-visible,
 .photo-banner .duo {
     box-shadow: -8px 8px 0 #ff2bd6;
 }
+
+/* ---------- Interludes (replace the old parallax bands) ---------- */
+.interlude {
+    position: relative;
+    overflow: hidden;
+    margin: 0;
+}
+
+/* Performer / AI dialogue */
+.interlude-dialogue {
+    background: #000;
+    color: #fff;
+    padding: 7rem 0 6rem;
+}
+
+.interlude-dialogue::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.04) 0 1px, transparent 1px 3px);
+}
+
+.dialogue {
+    max-width: 900px;
+    margin: 0 auto;
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-weight: 300;
+    font-size: 1.25rem;
+    line-height: 1.5;
+}
+
+.dialogue .dl-line {
+    margin: 0 0 1.25rem;
+}
+
+.dl-who {
+    font-weight: 500;
+    margin-right: 0.5em;
+}
+
+.dl-performer {
+    color: #ff5ce1;
+}
+
+.dl-ai {
+    color: #00d4ff;
+}
+
+.dl-cursor {
+    display: inline-block;
+    width: 0.55em;
+    height: 1em;
+    margin-left: 0.15em;
+    vertical-align: -0.12em;
+    background: #fff;
+    animation: cursor-blink 0.9s steps(1) infinite;
+}
+
+.dl-credit {
+    max-width: 900px;
+    margin: 2.5rem auto 0;
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 0.8rem;
+    color: rgba(255, 255, 255, 0.6);
+}
+
+/* Lines appear one by one (set up by js/live.js) */
+.dialogue.is-waiting .dl-line {
+    opacity: 0;
+}
+
+.dialogue .dl-line.is-shown {
+    animation: line-in 0.5s steps(4) both;
+}
+
+@keyframes line-in {
+    0% {
+        opacity: 0;
+        transform: translateX(-8px);
+        text-shadow: 4px 0 #ff2bd6, -4px 0 #00d4ff;
+    }
+
+    50% {
+        opacity: 1;
+        transform: translateX(6px);
+        text-shadow: -3px 0 #ff2bd6, 3px 0 #00d4ff;
+    }
+
+    100% {
+        opacity: 1;
+        transform: none;
+        text-shadow: none;
+    }
+}
+
+@media (min-width: 768px) {
+    .dialogue {
+        font-size: 1.85rem;
+    }
+}
+
+@media (min-width: 1200px) {
+    .dialogue {
+        font-size: 2.25rem;
+    }
+}
+
+/* Parallax wireframe, recoloured blue, with frozen glitch slices */
+.interlude-parallax {
+    height: 420px;
+    background-color: #0000ff;
+    background-image: url("../assets/img/wireframe-blue.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.interlude-parallax::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: repeating-linear-gradient(0deg, rgba(0, 0, 0, 0.12) 0 1px, transparent 1px 3px);
+}
+
+/* Each slice repeats the same fixed background, nudged sideways and re-tinted */
+.px-slice {
+    position: absolute;
+    left: 0;
+    right: 0;
+    background-image: url("../assets/img/wireframe-pink.jpg");
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.px-slice-1 {
+    top: 28%;
+    height: 10px;
+    background-position: calc(50% + 40px) center;
+}
+
+.px-slice-2 {
+    top: 61%;
+    height: 22px;
+    background-image: url("../assets/img/wireframe-cyan.jpg");
+    background-position: calc(50% - 60px) center;
+}
+
+.px-slice-3 {
+    top: 66%;
+    height: 4px;
+    background-position: calc(50% + 90px) center;
+}
+
+@media (max-width: 991.98px), (hover: none) {
+    .interlude-parallax,
+    .px-slice {
+        background-attachment: scroll;
+    }
+
+    .interlude-parallax {
+        height: 260px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .dl-cursor,
+    .dialogue .dl-line.is-shown {
+        animation: none;
+    }
+}
