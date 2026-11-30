@@ -50,29 +50,3 @@ window.addEventListener('DOMContentLoaded', () => {
     setTimeout(glitchLoop, 1200);
 });
 
-//
-// Interlude: dialogue lines appear one by one when scrolled into view.
-//
-
-window.addEventListener('DOMContentLoaded', () => {
-    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-    // Dialogue
-    const dialogue = document.querySelector('.dialogue');
-    if (dialogue && !reduceMotion) {
-        const lines = [...dialogue.querySelectorAll('.dl-line')];
-        dialogue.classList.add('is-waiting');
-        const reveal = () => {
-            const rect = dialogue.getBoundingClientRect();
-            if (rect.top > window.innerHeight * 0.75 || rect.bottom < 0) {
-                return;
-            }
-            window.removeEventListener('scroll', reveal);
-            lines.forEach((line, i) => {
-                setTimeout(() => line.classList.add('is-shown'), 300 + i * 1100);
-            });
-        };
-        window.addEventListener('scroll', reveal, { passive: true });
-        reveal();
-    }
-});
